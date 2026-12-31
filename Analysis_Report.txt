@@ -1,0 +1,189 @@
+
+-------------------------------------------------------------
+LINE     LEXEME               TOKEN TYPE
+-------------------------------------------------------------
+1        include              PREPROCESSOR DIRECTIVE
+1        <stdio.h>            HEADER FILE
+2        include              PREPROCESSOR DIRECTIVE
+2        <stdlib.h>           HEADER FILE
+4        define               PREPROCESSOR DIRECTIVE
+4        MAX                  MACRO NAME
+5        define               PREPROCESSOR DIRECTIVE
+5        PI                   MACRO NAME
+7        //                   SINGLE-LINE COMMENT
+8        struct               RESERVED KEYWORD
+8        Student              IDENTIFIER
+9        {                    OPEN BRACE
+10       int                  RESERVED KEYWORD
+10       age                  IDENTIFIER
+10       ;                    TERMINATING OPERATOR
+11       float                RESERVED KEYWORD
+11       marks                IDENTIFIER
+11       ;                    TERMINATING OPERATOR
+12       }                    CLOSE BRACE
+12       ;                    TERMINATING OPERATOR
+14       int                  RESERVED KEYWORD
+14       main                 IDENTIFIER
+14       (                    OPEN BRACE
+14       )                    CLOSE BRACE
+15       {                    OPEN BRACE
+16       //                   SINGLE-LINE COMMENT
+17       int                  RESERVED KEYWORD
+17       a                    IDENTIFIER
+17       =                    OPERATOR
+17       10                   INTEGER CONSTANT
+17       ;                    TERMINATING OPERATOR
+18       float                RESERVED KEYWORD
+18       b                    IDENTIFIER
+18       =                    OPERATOR
+18       3.14                 FLOATING CONSTANT
+18       ;                    TERMINATING OPERATOR
+19       char                 RESERVED KEYWORD
+19       ch                   IDENTIFIER
+19       =                    OPERATOR
+19       'A'                  CHARACTER CONSTANT
+19       ;                    TERMINATING OPERATOR
+20       unsigned             RESERVED KEYWORD
+20       int                  RESERVED KEYWORD
+20       num                  IDENTIFIER
+20       =                    OPERATOR
+20       20u                  INTEGER CONSTANT
+20       ;                    TERMINATING OPERATOR
+22       //                   SINGLE-LINE COMMENT
+23       int                  RESERVED KEYWORD
+23       arr                  IDENTIFIER
+23       [                    OPEN BRACE
+23       5                    INTEGER CONSTANT
+23       ]                    CLOSE BRACE
+23       =                    OPERATOR
+23       {                    OPEN BRACE
+23       10                   INTEGER CONSTANT
+23       ,                    SYMBOL
+23       20                   INTEGER CONSTANT
+23       ,                    SYMBOL
+23       30                   INTEGER CONSTANT
+23       ,                    SYMBOL
+23       40                   INTEGER CONSTANT
+23       ,                    SYMBOL
+23       50                   INTEGER CONSTANT
+23       }                    CLOSE BRACE
+23       ;                    TERMINATING OPERATOR
+25       /*                   MULTI-LINE COMMENT
+26       a                    IDENTIFIER
+26       =                    OPERATOR
+26       a                    IDENTIFIER
+26       +                    OPERATOR
+26       5                    INTEGER CONSTANT
+26       ;                    TERMINATING OPERATOR
+27       a                    IDENTIFIER
+27       ++                   OPERATOR
+27       ;                    TERMINATING OPERATOR
+28       a                    IDENTIFIER
+28       +=                   OPERATOR
+28       10                   INTEGER CONSTANT
+28       ;                    TERMINATING OPERATOR
+30       //                   SINGLE-LINE COMMENT
+31       if                   NON-RESERVED KEYWORD
+31       (                    OPEN BRACE
+31       a                    IDENTIFIER
+31       >=                   OPERATOR
+31       10                   INTEGER CONSTANT
+31       &&                   OPERATOR
+31       b                    IDENTIFIER
+31       <=                   OPERATOR
+31       5.5                  FLOATING CONSTANT
+31       )                    CLOSE BRACE
+32       {                    OPEN BRACE
+33       printf               IDENTIFIER
+33       (                    OPEN BRACE
+33       "Condition satisfied\n" STRING LITERAL
+33       )                    CLOSE BRACE
+33       ;                    TERMINATING OPERATOR
+34       }                    CLOSE BRACE
+35       else                 NON-RESERVED KEYWORD
+36       {                    OPEN BRACE
+37       printf               IDENTIFIER
+37       (                    OPEN BRACE
+37       "Condition failed\n" STRING LITERAL
+37       )                    CLOSE BRACE
+37       ;                    TERMINATING OPERATOR
+38       }                    CLOSE BRACE
+40       //                   SINGLE-LINE COMMENT
+41       for                  NON-RESERVED KEYWORD
+41       (                    OPEN BRACE
+41       int                  RESERVED KEYWORD
+41       i                    IDENTIFIER
+41       =                    OPERATOR
+41       0                    INTEGER CONSTANT
+41       ;                    TERMINATING OPERATOR
+41       i                    IDENTIFIER
+41       <                    OPERATOR
+41       5                    INTEGER CONSTANT
+41       ;                    TERMINATING OPERATOR
+41       i                    IDENTIFIER
+41       ++                   OPERATOR
+41       )                    CLOSE BRACE
+42       {                    OPEN BRACE
+43       arr                  IDENTIFIER
+43       [                    OPEN BRACE
+43       i                    IDENTIFIER
+43       ]                    CLOSE BRACE
+43       =                    OPERATOR
+43       arr                  IDENTIFIER
+43       [                    OPEN BRACE
+43       i                    IDENTIFIER
+43       ]                    CLOSE BRACE
+43       +                    OPERATOR
+43       1                    INTEGER CONSTANT
+43       ;                    TERMINATING OPERATOR
+44       }                    CLOSE BRACE
+46       //                   SINGLE-LINE COMMENT
+47       struct               RESERVED KEYWORD
+47       Student              IDENTIFIER
+47       s                    IDENTIFIER
+47       ;                    TERMINATING OPERATOR
+48       struct               RESERVED KEYWORD
+48       Student              IDENTIFIER
+48       *                    OPERATOR
+48       ptr                  IDENTIFIER
+48       =                    OPERATOR
+48       &                    OPERATOR
+48       s                    IDENTIFIER
+48       ;                    TERMINATING OPERATOR
+50       s                    IDENTIFIER
+50       .                    OPERATOR
+50       age                  IDENTIFIER
+50       =                    OPERATOR
+50       20                   INTEGER CONSTANT
+50       ;                    TERMINATING OPERATOR
+51       s                    IDENTIFIER
+51       .                    OPERATOR
+51       marks                IDENTIFIER
+51       =                    OPERATOR
+51       85.5                 FLOATING CONSTANT
+51       ;                    TERMINATING OPERATOR
+53       ptr                  IDENTIFIER
+53       ->                   OPERATOR
+53       age                  IDENTIFIER
+53       =                    OPERATOR
+53       25                   INTEGER CONSTANT
+53       ;                    TERMINATING OPERATOR
+55       //                   SINGLE-LINE COMMENT
+56       printf               IDENTIFIER
+56       (                    OPEN BRACE
+56       "Character = %c\n"   STRING LITERAL
+56       ,                    SYMBOL
+56       ch                   IDENTIFIER
+56       )                    CLOSE BRACE
+56       ;                    TERMINATING OPERATOR
+57       printf               IDENTIFIER
+57       (                    OPEN BRACE
+57       "Value = %d\n"       STRING LITERAL
+57       ,                    SYMBOL
+57       a                    IDENTIFIER
+57       )                    CLOSE BRACE
+57       ;                    TERMINATING OPERATOR
+59       return               NON-RESERVED KEYWORD
+59       0                    INTEGER CONSTANT
+59       ;                    TERMINATING OPERATOR
+60       }                    CLOSE BRACE
